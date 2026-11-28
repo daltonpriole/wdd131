@@ -23,54 +23,52 @@
     <main>
         <form method="GET" action="avaliacao.html" class="fw1">
             <!-- Nome do Produto -->
-            <legend><label for="tema">Nome do Produto</label></legend>
+            <label for="tema" class="titulo-campo">Nome do Produto</label>
             <select id="tema" name="tema" required>
-                <option value="" disabled selected>Escolha um Produto ...</option>
+                <option value="" disabled selected>Selecione um Produto ...</option>
             </select>
-
+        
             <!-- Classificação Geral -->
-            <legend>Classificação Geral</legend>
+            <p class="titulo-campo">Classificação Geral</p>
             <div class="rating">
-                <label for="star1"><input type="radio" id="star1" name="publico" value="1star"
-                        required><span>☆</span></label>
-                <label for="star2"><input type="radio" id="star2" name="publico" value="2star"><span>☆☆</span></label>
-                <label for="star3"><input type="radio" id="star3" name="publico" value="3star"><span>☆☆☆</span></label>
-                <label for="star4"><input type="radio" id="star4" name="publico" value="4star"><span>☆☆☆☆</span></label>
-                <label for="star5"><input type="radio" id="star5" name="publico"
-                        value="5star"><span>☆☆☆☆☆</span></label>
+                <label for="star1"><input type="radio" id="star1" name="publico" value="1star" required><span>☆</span></label>
+                <label for="star2"><input type="radio" id="star2" name="publico" value="2star" required><span>☆☆</span></label>
+                <label for="star3"><input type="radio" id="star3" name="publico" value="3star" required><span>☆☆☆</span></label>
+                <label for="star4"><input type="radio" id="star4" name="publico" value="4star" required><span>☆☆☆☆</span></label>
+                <label for="star5"><input type="radio" id="star5" name="publico" value="5star" required><span>☆☆☆☆☆</span></label>
             </div>
-
+        
             <!-- Data de Instalação -->
-            <legend><label for="dataInstalacao">Data de Instalação</label></legend>
+            <label for="dataInstalacao" class="titulo-campo">Data de Instalação</label>
             <input type="date" id="dataInstalacao" name="data" required>
-
+        
             <!-- Recursos Úteis -->
-            <legend>Quais recursos você achou úteis no produto?<br>
+            <p class="titulo-campo">Quais recursos você achou úteis no produto?<br>
                 <span class="subtitulo">(Marque todos que se aplicam)</span>
-            </legend>
+            </p>
             <div class="checkbox-group">
                 <label for="durabilidade"><input type="checkbox" id="durabilidade" name="durabilidade"
                         value="sim">Durabilidade</label>
-                <label for="facilidade"><input type="checkbox" id="facilidade" name="facilidade" value="sim">Facilidade
-                    de uso</label>
-                <label for="desempenho"><input type="checkbox" id="desempenho" name="desempenho"
-                        value="sim">Desempenho</label>
+                <label for="facilidade"><input type="checkbox" id="facilidade" name="facilidade" value="sim">Facilidade de
+                    uso</label>
+                <label for="desempenho"><input type="checkbox" id="desempenho" name="desempenho" value="sim">Desempenho</label>
                 <label for="design"><input type="checkbox" id="design" name="design" value="sim">Design</label>
             </div>
-
+        
             <!-- Avaliação Escrita -->
-            <legend><label for="comentario">Avaliação Escrita <span class="opcional">(Opcional)</span></label></legend>
+            <label for="comentario" class="titulo-campo">Avaliação Escrita <span class="opcional">(Opcional)</span></label>
             <textarea id="comentario" name="comentario" rows="5"></textarea>
-
+        
             <!-- Seu Nome -->
-            <legend><label for="nomeUsuario">Seu Nome <span class="opcional">(Opcional)</span></label></legend>
+            <label for="nomeUsuario" class="titulo-campo">Seu Nome <span class="opcional">(Opcional)</span></label>
             <input type="text" id="nomeUsuario" name="nome">
-
+        
             <!-- Botão Enviar -->
             <div class="button">
                 <input type="submit" id="btnEnviar" value="Publicar Avaliação">
             </div>
         </form>
+
     </main>
 
     <footer>

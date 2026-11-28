@@ -53,7 +53,6 @@ form {
 
 /*------- ESTILIZAÇÃO DO FORMULÁRIO -----------*/
 
-.fw1 legend,
 .fw1 .titulo-campo {
     color: var(--text-dark);
     font-weight: 700;
@@ -63,10 +62,6 @@ form {
 }
 
 .fw1 .titulo-campo:first-of-type {
-    margin-top: 0;
-}
-
-.fw1 legend:first-of-type {
     margin-top: 0;
 }
 
