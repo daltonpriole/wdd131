@@ -17,7 +17,7 @@ body {
     align-items: center;
     font-family: 'Roboto', sans-serif;
     min-height: 100vh;
-    padding: 20px;
+    padding: 0 20px;
     background-color: var(--back2);
 }
 
@@ -43,6 +43,7 @@ header h1 {
 
 main {
     margin: 15px 0;
+    flex: 1;
 }
 
 form {
@@ -180,7 +181,7 @@ footer {
     background-color: var(--back1);
     color: var(--back2);
     text-align: center;
-    padding: 18px 10px;
+    padding: 20px;
     font-size: 0.9rem;
 }
 
