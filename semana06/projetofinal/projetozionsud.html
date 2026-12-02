@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zion SUD - Mural das Capelas de São Carlos</title>
+    <meta name="description"
+        content="Mural de informações, endereços, horários e atividades semanais das 5 capelas da Estaca São Carlos.">
+    <meta name="author" content="Dalton Priole">
+    <link rel="stylesheet" href="estilos/estilo.css">
+    <script src="scripts/plano.js" defer></script>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <h1>Projeto Zion SUD Estaca São Carlos</h1>
+    </header>
+    <nav>
+        <button id="menu" title="Abrir Menu" aria-label="Abrir Menu"></button>
+        <ul class="navigation">
+            <li><a href="projetozionsud.html" class="active">Principal</a></li>
+            <li><a href="albumfotos.html">Fotos</a></li>
+            <li><a href="formulario.html">Contatos</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="hero">
+            <picture>
+                <source media="(min-width: 750px)" srcset="images/brasil-medio.webp">
+                <img src="images/brasil-menor.webp" alt="Estaca São Carlos - Brasil">
+            </picture>
+
+            <!-- Capela 1: Tijuco Preto -->
+            <section class="card card-capela1">
+                <h2>1. Capela Tijuco Preto</h2>
+                <p><strong>Endereço:</strong> Av. Dr. Carlos Botelho, Tijuco Preto — São Carlos/SP</p>
+                <p><strong>Reuniões Dominicais:</strong> Domingos, das 09h00 às 11h00</p>
+                <table class="tabela-atividades">
+                    <thead>
+                        <tr>
+                            <th>Dia</th>
+                            <th>Horário</th>
+                            <th>Atividade</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Terça</td>
+                            <td>19h30</td>
+                            <td>Seminário e Instituto</td>
+                        </tr>
+                        <tr>
+                            <td>Quarta</td>
+                            <td>19h30</td>
+                            <td>Mutual dos Jovens</td>
+                        </tr>
+                        <tr>
+                            <td>Sábado</td>
+                            <td>15h00</td>
+                            <td>História da Família</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Capela 2: Jardim Ricetti -->
+            <section class="card card-capela2">
+                <h2>2. Capela Jardim Ricetti</h2>
+                <p><strong>Endereço:</strong> Região Jardim Ricetti — São Carlos/SP</p>
+                <p><strong>Reuniões Dominicais:</strong> Domingos, das 09h00 às 11h00</p>
+                <table class="tabela-atividades">
+                    <thead>
+                        <tr>
+                            <th>Dia</th>
+                            <th>Horário</th>
+                            <th>Atividade</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Terça</td>
+                            <td>19h30</td>
+                            <td>Aula do Seminário</td>
+                        </tr>
+                        <tr>
+                            <td>Quinta</td>
+                            <td>19h30</td>
+                            <td>Atividades das Organizações</td>
+                        </tr>
+                        <tr>
+                            <td>Sábado</td>
+                            <td>09h00</td>
+                            <td>Mutirão e Serviço</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Capela 3: Parque Santa Felícia -->
+            <section class="card card-capela3">
+                <h2>3. Capela Parque Santa Felícia</h2>
+                <p><strong>Endereço:</strong> Região Parque Santa Felícia — São Carlos/SP</p>
+                <p><strong>Reuniões Dominicais:</strong> Domingos, das 09h30 às 11h30</p>
+                <table class="tabela-atividades">
+                    <thead>
+                        <tr>
+                            <th>Dia</th>
+                            <th>Horário</th>
+                            <th>Atividade</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Quarta</td>
+                            <td>19h30</td>
+                            <td>Seminário / Rapazes e Moças</td>
+                        </tr>
+                        <tr>
+                            <td>Quinta</td>
+                            <td>20h00</td>
+                            <td>Sociedade de Socorro</td>
+                        </tr>
+                        <tr>
+                            <td>Sábado</td>
+                            <td>16h00</td>
+                            <td>Esportes e Integração</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Capela 4: Vila Prado -->
+            <section class="card card-capela4">
+                <h2>4. Capela Vila Prado</h2>
+                <p><strong>Endereço:</strong> Região Vila Prado — São Carlos/SP</p>
+                <p><strong>Reuniões Dominicais:</strong> Domingos, das 09h00 às 11h00</p>
+                <table class="tabela-atividades">
+                    <thead>
+                        <tr>
+                            <th>Dia</th>
+                            <th>Horário</th>
+                            <th>Atividade</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Terça</td>
+                            <td>19h30</td>
+                            <td>Seminário e Instituto</td>
+                        </tr>
+                        <tr>
+                            <td>Quarta</td>
+                            <td>19h30</td>
+                            <td>Atividade dos Jovens</td>
+                        </tr>
+                        <tr>
+                            <td>Sábado</td>
+                            <td>14h30</td>
+                            <td>Ensaio do Coral</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- Capela 5: Cidade Aracy -->
+            <section class="card card-capela5">
+                <h2>5. Capela Cidade Aracy</h2>
+                <p><strong>Endereço:</strong> Região Cidade Aracy — São Carlos/SP</p>
+                <p><strong>Reuniões Dominicais:</strong> Domingos, das 09h00 às 11h00</p>
+                <table class="tabela-atividades">
+                    <thead>
+                        <tr>
+                            <th>Dia</th>
+                            <th>Horário</th>
+                            <th>Atividade</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Quarta</td>
+                            <td>19h30</td>
+                            <td>Seminário e Jovens</td>
+                        </tr>
+                        <tr>
+                            <td>Quinta</td>
+                            <td>19h30</td>
+                            <td>Noite de Integração</td>
+                        </tr>
+                        <tr>
+                            <td>Sábado</td>
+                            <td>10h00</td>
+                            <td>Atividades da Primária</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy;<span id="anoatual"></span> 🏛️ Dalton Priole 🗺️ São Carlos, Brasil</p>
+        <p class="ultima-modificacao">Last Modification: <span id="ultimaModificacao"></span></p>
+    </footer>
+</body>
+
+</html>

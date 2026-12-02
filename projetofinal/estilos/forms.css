@@ -1,0 +1,215 @@
+:root {
+    --back1: #040334;
+    --back2: #ffffff;
+    --back3: rgba(116, 116, 116, 0.25);
+    --text-dark: #111111;
+}
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: 'Roboto', sans-serif;
+    min-height: 100vh;
+    padding: 0 20px;
+    background-color: var(--back2);
+}
+
+/* Mantém Header, Main e Footer com exatamente a mesma largura */
+header,
+main,
+footer {
+    width: 100%;
+    max-width: 450px;
+}
+
+header {
+    background-color: var(--back1);
+    color: var(--back2);
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+main {
+    margin: 15px 0;
+    flex: 1;
+}
+
+form {
+    background-color: var(--back3);
+    padding: 1.5rem;
+    border-radius: 6px;
+}
+
+/*------- ESTILIZAÇÃO DO FORMULÁRIO -----------*/
+
+.fw1 .titulo-campo {
+    color: var(--text-dark);
+    font-weight: 700;
+    font-size: 0.95rem;
+    margin-top: 1.2rem;
+    margin-bottom: 0.4rem;
+}
+
+.fw1 .titulo-campo:first-of-type {
+    margin-top: 0;
+}
+
+.fw1 .subtitulo {
+    font-style: italic;
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+.fw1 .opcional {
+    color: #1a5276;
+    font-weight: 500;
+    font-size: 0.85rem;
+}
+
+/* Campos de entrada */
+.fw1 input[type="text"],
+.fw1 input[type="date"],
+.fw1 select,
+.fw1 textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: none;
+    border-radius: 4px;
+    background-color: #ffffff;
+    font-family: 'Roboto', sans-serif;
+    font-size: 0.95rem;
+    color: #333;
+}
+
+/* Estrelas lado a lado com bolinha embaixo */
+.fw1 .rating {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 10px;
+}
+
+.fw1 .rating label {
+    display: flex;
+    flex-direction: column-reverse;
+    /* Coloca a estrela em cima e o rádio embaixo */
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+    color: var(--text-dark);
+}
+
+.fw1 input[type="radio"] {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--back1);
+    cursor: pointer;
+}
+
+/* Checkboxes alinhados */
+.fw1 .checkbox-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 6px;
+}
+
+.fw1 .checkbox-group label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: var(--text-dark);
+    cursor: pointer;
+}
+
+.fw1 input[type="checkbox"] {
+    width: 24px;
+    height: 24px;
+    accent-color: var(--back1);
+    cursor: pointer;
+}
+
+/* Botão de Enviar estilo modelo */
+.fw1 .button {
+    margin-top: 1.5rem;
+}
+
+.fw1 input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #efefef;
+    border: 1px solid #b0b0b0;
+    border-radius: 4px;
+    color: #000000;
+    font-size: 1.15rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.fw1 input[type="submit"]:hover {
+    background-color: #dcdcdc;
+}
+
+/* Validação visual nos campos obrigatórios */
+.fw1 input:required,
+.fw1 select:required {
+    border-left: solid 6px rgb(168, 53, 53);
+}
+
+.fw1 input:required:valid,
+.fw1 select:required:valid {
+    border-left: solid 6px rgb(46, 160, 100);
+}
+
+/* Rodapé */
+footer {
+    background-color: var(--back1);
+    color: var(--back2);
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9rem;
+}
+
+footer p {
+    margin: 0.25rem 0;
+}
+
+.ultima-modificacao {
+    color: #f1c40f;
+    font-size: 0.85rem;
+}
+
+@media (min-width: 750px) {
+
+    header,
+    main,
+    footer {
+        width: 100%;
+        max-width: 550px;
+        /* Garante que os três tenham exatamente a mesma largura */
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    form.fw1 {
+        padding: 2rem;
+        /* Mantém o espaçamento interno generoso nas bordas */
+    }
+}

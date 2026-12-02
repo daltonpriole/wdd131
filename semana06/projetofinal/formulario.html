@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zion SUD - Contatos e Informações</title>
+    <meta name="description" content="Entre em contato com as 5 capelas da Estaca São Carlos.">
+    <meta name="author" content="Dalton Priole">
+    <link rel="stylesheet" href="estilos/estilo.css">
+    <script src="scripts/plano.js" defer></script>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <h1>Projeto Zion SUD Estaca São Carlos</h1>
+    </header>
+    <nav>
+        <button id="menu" title="Abrir Menu" aria-label="Abrir Menu"></button>
+        <ul class="navigation">
+            <li><a href="projetozionsud.html">Principal</a></li>
+            <li><a href="albumfotos.html">Fotos</a></li>
+            <li><a href="formulario.html" class="active">Contatos</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="page-header">
+            <h2>Contato com as Capelas</h2>
+            <p>Deixe seu contato e dúvida sobre horários, reuniões ou atividades semanais.</p>
+        </div>
+
+        <div class="form-container">
+            <form method="GET" action="avaliacao.html" class="fw1" id="formContato">
+                <label for="tema" class="titulo-campo">Capela de Interesse</label>
+                <select id="tema" name="tema" required>
+                    <option value="" disabled selected>Selecione uma Capela...</option>
+                </select>
+
+                <label for="nomeUsuario" class="titulo-campo">Seu Nome</label>
+                <input type="text" id="nomeUsuario" name="nome" placeholder="Digite seu nome completo" required>
+
+                <label for="celular" class="titulo-campo">Celular / WhatsApp <span class="opcional">(Informe celular,
+                        e-mail ou ambos)</span></label>
+                <input type="tel" id="celular" name="celular" placeholder="(16) 99999-9999">
+
+                <label for="email" class="titulo-campo">E-mail <span class="opcional">(Informe celular, e-mail ou
+                        ambos)</span></label>
+                <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com">
+
+                <p class="titulo-campo">Quais informações você procura?<br>
+                    <span class="subtitulo">(Marque todas as opções desejadas)</span>
+                </p>
+                <div class="checkbox-group">
+                    <label for="reuniaoDominical"><input type="checkbox" id="reuniaoDominical" name="interesse"
+                            value="dominical">Horários das Reuniões Dominicais</label>
+                    <label for="seminarioInstituto"><input type="checkbox" id="seminarioInstituto" name="interesse"
+                            value="seminario">Aulas do Seminário e Instituto</label>
+                    <label for="atividadesSemanais"><input type="checkbox" id="atividadesSemanais" name="interesse"
+                            value="semanais">Atividades Semanais das Organizações</label>
+                    <label for="visitaMissionarios"><input type="checkbox" id="visitaMissionarios" name="interesse"
+                            value="missionarios">Receber visita dos Missionários</label>
+                </div>
+
+                <label for="comentario" class="titulo-campo">Mensagem ou Dúvida <span
+                        class="opcional">(Opcional)</span></label>
+                <textarea id="comentario" name="comentario" rows="4"
+                    placeholder="Escreva sua mensagem aqui..."></textarea>
+
+                <p class="titulo-campo">Como você avalia o portal Zion SUD? <span class="opcional">(Opcional)</span></p>
+                <div class="rating">
+                    <label for="star1"><input type="radio" id="star1" name="avaliacao"
+                            value="1star"><span>☆</span></label>
+                    <label for="star2"><input type="radio" id="star2" name="avaliacao"
+                            value="2star"><span>☆☆</span></label>
+                    <label for="star3"><input type="radio" id="star3" name="avaliacao"
+                            value="3star"><span>☆☆☆</span></label>
+                    <label for="star4"><input type="radio" id="star4" name="avaliacao"
+                            value="4star"><span>☆☆☆☆</span></label>
+                    <label for="star5"><input type="radio" id="star5" name="avaliacao"
+                            value="5star"><span>☆☆☆☆☆</span></label>
+                </div>
+
+                <div class="button">
+                    <input type="submit" id="btnEnviar" value="Enviar Contato">
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy;<span id="anoatual"></span> 🏛️ Dalton Priole 🗺️ São Carlos, Brasil</p>
+        <p class="ultima-modificacao">Last Modification: <span id="ultimaModificacao"></span></p>
+    </footer>
+</body>
+
+</html>
