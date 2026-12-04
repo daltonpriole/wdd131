@@ -1,0 +1,24 @@
+<header class="site-header">
+    <div class="logo-area">
+        <!-- Logo SVG: Torre estilizada + 5 pontos das capelas -->
+        <svg class="logo-icon" viewBox="0 0 64 64" width="52" height="52" xmlns="http://w3.org" role="img" aria-label="Logo Zion SUD Estaca São Carlos">
+            <!-- Fundo circular azul escuro -->
+            <circle cx="32" cy="32" r="30" fill="#326c90" stroke="#ffffff" stroke-width="2.5"/>
+            <!-- Torre central estilizada -->
+            <polygon points="32,8 27,22 37,22" fill="#ffffff"/>
+            <rect x="25" y="23" width="14" height="14" rx="1" fill="#ffffff"/>
+            <!-- Arco da porta -->
+            <path d="M29 37 V30 A3 3 0 0 1 35 30 V37 Z" fill="#326c90"/>
+            <!-- 5 pontos representando as 5 capelas de São Carlos -->
+            <circle cx="16" cy="45" r="2.8" fill="#54a3df"/>
+            <circle cx="24" cy="47" r="2.8" fill="#ffffff"/>
+            <circle cx="32" cy="48" r="3.2" fill="#54a3df"/>
+            <circle cx="40" cy="47" r="2.8" fill="#ffffff"/>
+            <circle cx="48" cy="45" r="2.8" fill="#54a3df"/>
+        </svg>
+        <div class="logo-texto">
+            <h1>Zion SUD</h1>
+            <span>Estaca São Carlos</span>
+        </div>
+    </div>
+</header>

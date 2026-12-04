@@ -25,48 +25,226 @@ document.addEventListener("DOMContentLoaded", () => {
     const gridFotos = document.querySelector(".res-grid");
     if (gridFotos) {
         const atividades = [
+            // Capela Tijuco Preto
             {
-                titulo: "Conferência da Estaca São Carlos",
+                titulo: "Atividade Primaria",
                 capela: "Tijuco Preto",
                 organizacao: "Estaca São Carlos",
                 data: "2026-03-15",
-                imageUrl: "images/brasil-medio.webp"
+                imageUrl: "images/tijuco_primaria.webp"
             },
             {
-                titulo: "Encontro de Jovens e Seminário",
-                capela: "Jardim Ricetti",
-                organizacao: "Jovens e Instituto",
+                titulo: "Encontro de Rapazes e Moças",
+                capela: "Tijuco Preto",
+                organizacao: "Jovens ORM",
                 data: "2026-04-18",
-                imageUrl: "images/brasil-menor.webp"
+                imageUrl: "images/tijuco_orm.webp"
             },
             {
-                titulo: "Acampamento dos Rapazes e Moças",
-                capela: "Parque Santa Felícia",
-                organizacao: "Organização dos Jovens",
+                titulo: "Atividade Sociedade de Socorro",
+                capela: "Tijuco Preto",
+                organizacao: "Organização da Sociedade de Socorro",
                 data: "2026-05-22",
-                imageUrl: "images/brasil-medio.webp"
+                imageUrl: "images/tijuco_soc.webp"
             },
             {
-                titulo: "Noite Familiar e Integração",
-                capela: "Vila Prado",
-                organizacao: "Sociedade de Socorro",
+                titulo: "Visita a Membros Novos",
+                capela: "Tijuco Preto",
+                organizacao: "Obra Missionaria",
                 data: "2026-06-14",
-                imageUrl: "images/brasil-menor.webp"
+                imageUrl: "images/tijuco_obra.webp"
+            },
+            {
+                titulo: "Projeto Mãos que Ajudam",
+                capela: "Tijuco Preto",
+                organizacao: "Lideres de Serviço",
+                data: "2026-08-09",
+                imageUrl: "images/tijuco_maos.webp"
+            },
+            {
+                titulo: "Atividade Quoruns",
+                capela: "Tijuco Preto",
+                organizacao: "Quoruns de Elderes e Sumos",
+                data: "2026-10-18",
+                imageUrl: "images/tijuco_quorun.webp"
+            },
+
+            // Capela Jardim Ricetti
+            {
+                titulo: "Atividade Primaria",
+                capela: "Jardim Ricetti",
+                organizacao: "Estaca São Carlos",
+                data: "2026-03-15",
+                imageUrl: "images/tijuco_primaria.webp"
+            },
+            {
+                titulo: "Encontro de Rapazes e Moças",
+                capela: "Jardim Ricetti",
+                organizacao: "Jovens ORM",
+                data: "2026-04-18",
+                imageUrl: "images/tijuco_orm.webp"
+            },
+            {
+                titulo: "Atividade Sociedade de Socorro",
+                capela: "Jardim Ricetti",
+                organizacao: "Organização da Sociedade de Socorro",
+                data: "2026-05-22",
+                imageUrl: "images/tijuco_soc.webp"
+            },
+            {
+                titulo: "Visita a Membros Novos",
+                capela: "Jardim Ricetti",
+                organizacao: "Obra Missionaria",
+                data: "2026-06-14",
+                imageUrl: "images/tijuco_obra.webp"
+            },
+            {
+                titulo: "Projeto Mãos que Ajudam",
+                capela: "Jardim Ricetti",
+                organizacao: "Lideres de Serviço",
+                data: "2026-08-09",
+                imageUrl: "images/tijuco_maos.webp"
+            },
+            {
+                titulo: "Atividade Quoruns",
+                capela: "Jardim Ricetti",
+                organizacao: "Quoruns de Elderes e Sumos",
+                data: "2026-10-18",
+                imageUrl: "images/tijuco_quorun.webp"
+            },
+
+            // Capela Parque Santa Felícia
+            {
+                titulo: "Atividade Primaria",
+                capela: "Parque Santa Felícia",
+                organizacao: "Estaca São Carlos",
+                data: "2026-03-15",
+                imageUrl: "images/tijuco_primaria.webp"
+            },
+            {
+                titulo: "Encontro de Rapazes e Moças",
+                capela: "Parque Santa Felícia",
+                organizacao: "Jovens ORM",
+                data: "2026-04-18",
+                imageUrl: "images/tijuco_orm.webp"
+            },
+            {
+                titulo: "Atividade Sociedade de Socorro",
+                capela: "Parque Santa Felícia",
+                organizacao: "Organização da Sociedade de Socorro",
+                data: "2026-05-22",
+                imageUrl: "images/tijuco_soc.webp"
+            },
+            {
+                titulo: "Visita a Membros Novos",
+                capela: "Parque Santa Felícia",
+                organizacao: "Obra Missionaria",
+                data: "2026-06-14",
+                imageUrl: "images/tijuco_obra.webp"
+            },
+            {
+                titulo: "Projeto Mãos que Ajudam",
+                capela: "Parque Santa Felícia",
+                organizacao: "Lideres de Serviço",
+                data: "2026-08-09",
+                imageUrl: "images/tijuco_maos.webp"
+            },
+            {
+                titulo: "Atividade Quoruns",
+                capela: "Parque Santa Felícia",
+                organizacao: "Quoruns de Elderes e Sumos",
+                data: "2026-10-18",
+                imageUrl: "images/tijuco_quorun.webp"
+            },
+
+            // Capela Vila Prado
+            {
+                titulo: "Atividade Primaria",
+                capela: "Vila Prado",
+                organizacao: "Estaca São Carlos",
+                data: "2026-03-15",
+                imageUrl: "images/tijuco_primaria.webp"
+            },
+            {
+                titulo: "Encontro de Rapazes e Moças",
+                capela: "Vila Prado",
+                organizacao: "Jovens ORM",
+                data: "2026-04-18",
+                imageUrl: "images/tijuco_orm.webp"
+            },
+            {
+                titulo: "Atividade Sociedade de Socorro",
+                capela: "Vila Prado",
+                organizacao: "Organização da Sociedade de Socorro",
+                data: "2026-05-22",
+                imageUrl: "images/tijuco_soc.webp"
+            },
+            {
+                titulo: "Visita a Membros Novos",
+                capela: "Vila Prado",
+                organizacao: "Obra Missionaria",
+                data: "2026-06-14",
+                imageUrl: "images/tijuco_obra.webp"
+            },
+            {
+                titulo: "Projeto Mãos que Ajudam",
+                capela: "Vila Prado",
+                organizacao: "Lideres de Serviço",
+                data: "2026-08-09",
+                imageUrl: "images/tijuco_maos.webp"
+            },
+            {
+                titulo: "Atividade Quoruns",
+                capela: "Vila Prado",
+                organizacao: "Quoruns de Elderes e Sumos",
+                data: "2026-10-18",
+                imageUrl: "images/tijuco_quorun.webp"
+            },
+
+            // Capela Cidade Aracy
+            {
+                titulo: "Atividade Primaria",
+                capela: "Cidade Aracy",
+                organizacao: "Estaca São Carlos",
+                data: "2026-03-15",
+                imageUrl: "images/tijuco_primaria.webp"
+            },
+            {
+                titulo: "Encontro de Rapazes e Moças",
+                capela: "Cidade Aracy",
+                organizacao: "Jovens ORM",
+                data: "2026-04-18",
+                imageUrl: "images/tijuco_orm.webp"
+            },
+            {
+                titulo: "Atividade Sociedade de Socorro",
+                capela: "Cidade Aracy",
+                organizacao: "Organização da Sociedade de Socorro",
+                data: "2026-05-22",
+                imageUrl: "images/tijuco_soc.webp"
+            },
+            {
+                titulo: "Visita a Membros Novos",
+                capela: "Cidade Aracy",
+                organizacao: "Obra Missionaria",
+                data: "2026-06-14",
+                imageUrl: "images/tijuco_obra.webp"
             },
             {
                 titulo: "Projeto Mãos que Ajudam",
                 capela: "Cidade Aracy",
-                organizacao: "Quórum de Élderes",
+                organizacao: "Lideres de Serviço",
                 data: "2026-08-09",
-                imageUrl: "images/brasil-medio.webp"
+                imageUrl: "images/tijuco_maos.webp"
             },
             {
-                titulo: "Apresentação da Primária",
-                capela: "Tijuco Preto",
-                organizacao: "Primária",
+                titulo: "Atividade Quoruns",
+                capela: "Cidade Aracy",
+                organizacao: "Quoruns de Elderes e Sumos",
                 data: "2026-10-18",
-                imageUrl: "images/brasil-menor.webp"
+                imageUrl: "images/tijuco_quorun.webp"
             }
+
         ];
 
         function renderizarCards(lista) {
